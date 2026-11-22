@@ -15,7 +15,7 @@ namespace apn
 		//
 		// 指定された文字列を翻訳して返します。
 		//
-		inline LPCWSTR operator()(const std::wstring& text)
+		inline std::wstring operator()(const std::wstring& text)
 		{
 			return config->translate(config, text.c_str());
 		}
@@ -23,7 +23,7 @@ namespace apn
 		//
 		// 指定された文字列を翻訳して返します。
 		//
-		inline LPCWSTR operator()(const std::wstring& section, const std::wstring& text)
+		inline std::wstring operator()(const std::wstring& section, const std::wstring& text)
 		{
 			return config->get_language_text(config, section.c_str(), text.c_str());
 		}

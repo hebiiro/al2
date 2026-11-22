@@ -173,7 +173,7 @@ namespace apn
 						::EnumChildWindows(hwnd, [](HWND child, LPARAM l_param) -> BOOL
 						{
 							// 子ウィンドウを翻訳します。
-							::SetWindowTextW(child, tr(my::get_window_text(child)));
+							::SetWindowTextW(child, tr(my::get_window_text(child)).c_str());
 
 							return TRUE;
 						},
