@@ -28,6 +28,7 @@ git submodule add https://github.com/hebiiro/al2_timeline_object_arranger
 git submodule add https://github.com/hebiiro/al2_timeline_object_lister
 git submodule add https://github.com/hebiiro/al2_timeline_scroller
 git submodule add https://github.com/hebiiro/al2_ripple_cutter
+git submodule add https://github.com/hebiiro/al2_object_saver
 git submodule add https://github.com/hebiiro/al2_auto_ducker
 ```
 

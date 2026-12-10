@@ -17,7 +17,7 @@
 	* [リストアップ](https://github.com/hebiiro/al2_timeline_object_lister)
 	* [TLスクロール](https://github.com/hebiiro/al2_timeline_scroller)
 	* [リップルカット](https://github.com/hebiiro/al2_ripple_cutter)
-	* [ファイルに保存](https://github.com/hebiiro/al2_object_saver)
+	* [画像出力](https://github.com/hebiiro/al2_object_saver)
 	* [外部アプリ前面表示](https://github.com/hebiiro/al2_appride)
 	* [アプリサムネイル表示](https://github.com/hebiiro/al2_app_thumbnail)
 * フィルタプラグイン

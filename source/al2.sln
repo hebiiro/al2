@@ -59,6 +59,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "al2_ripple_cutter", "al2_ri
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "al2_timeline_object_lister", "al2_timeline_object_lister\source\al2_timeline_object_lister\al2_timeline_object_lister.vcxproj", "{CAC411AB-B8C6-499A-886C-2A60D2474FD8}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "al2_object_saver", "al2_object_saver\source\al2_object_saver\al2_object_saver.vcxproj", "{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -203,6 +205,14 @@ Global
 		{CAC411AB-B8C6-499A-886C-2A60D2474FD8}.Release|x64.Build.0 = Release|x64
 		{CAC411AB-B8C6-499A-886C-2A60D2474FD8}.Release|x86.ActiveCfg = Release|Win32
 		{CAC411AB-B8C6-499A-886C-2A60D2474FD8}.Release|x86.Build.0 = Release|Win32
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Debug|x64.ActiveCfg = Debug|x64
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Debug|x64.Build.0 = Debug|x64
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Debug|x86.ActiveCfg = Debug|Win32
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Debug|x86.Build.0 = Debug|Win32
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Release|x64.ActiveCfg = Release|x64
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Release|x64.Build.0 = Release|x64
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Release|x86.ActiveCfg = Release|Win32
+		{45F5FD02-A787-492B-B3F0-B4D4FE3DA101}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
