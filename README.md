@@ -6,18 +6,22 @@
 
 ## 💫各リポジトリへのリンク
 
-* [スリム化MOD](https://github.com/hebiiro/al2_slimming)
-* [UIドレッシングMOD](https://github.com/hebiiro/al2_ui_dressing)
-* [フォント視覚化MOD](https://github.com/hebiiro/al2_visual_font)
-* [プリセット追加MOD](https://github.com/hebiiro/al2_preset_adder)
-* [ダイアログサイズ変更MOD](https://github.com/hebiiro/al2_dialog_resizer)
-* [整列](https://github.com/hebiiro/al2_timeline_object_arranger)
-* [リストアップ](https://github.com/hebiiro/al2_timeline_object_lister)
-* [TLスクロール](https://github.com/hebiiro/al2_timeline_scroller)
-* [リップルカット](https://github.com/hebiiro/al2_ripple_cutter)
-* [外部アプリ前面表示](https://github.com/hebiiro/al2_appride)
-* [アプリサムネイル表示](https://github.com/hebiiro/al2_app_thumbnail)
-* [自動ダッキング](https://github.com/hebiiro/al2_auto_ducker)
+* MOD
+	* [スリム化MOD](https://github.com/hebiiro/al2_slimming)
+	* [UIドレッシングMOD](https://github.com/hebiiro/al2_ui_dressing)
+	* [フォント視覚化MOD](https://github.com/hebiiro/al2_visual_font)
+	* [プリセット追加MOD](https://github.com/hebiiro/al2_preset_adder)
+	* [ダイアログサイズ変更MOD](https://github.com/hebiiro/al2_dialog_resizer)
+* 汎用プラグイン
+	* [整列](https://github.com/hebiiro/al2_timeline_object_arranger)
+	* [リストアップ](https://github.com/hebiiro/al2_timeline_object_lister)
+	* [TLスクロール](https://github.com/hebiiro/al2_timeline_scroller)
+	* [リップルカット](https://github.com/hebiiro/al2_ripple_cutter)
+	* [ファイルに保存](https://github.com/hebiiro/al2_object_saver)
+	* [外部アプリ前面表示](https://github.com/hebiiro/al2_appride)
+	* [アプリサムネイル表示](https://github.com/hebiiro/al2_app_thumbnail)
+* フィルタプラグイン
+	* [自動ダッキング](https://github.com/hebiiro/al2_auto_ducker)
 
 ## 🏷️共通事項
 
