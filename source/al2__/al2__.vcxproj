@@ -151,6 +151,9 @@
     <ProjectReference Include="..\al2_dialog_resizer\source\al2_dialog_resizer\al2_dialog_resizer.vcxproj">
       <Project>{1ca56d9b-617a-4710-be98-dc3123271314}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\al2_mneme\source\al2_mneme\al2_mneme.vcxproj">
+      <Project>{0c9b8add-e7a6-4446-9e29-6123ef01f654}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\al2_object_saver\source\al2_object_saver\al2_object_saver.vcxproj">
       <Project>{45f5fd02-a787-492b-b3f0-b4d4fe3da101}</Project>
     </ProjectReference>

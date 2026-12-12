@@ -22,6 +22,7 @@
 	* [アプリサムネイル表示](https://github.com/hebiiro/al2_app_thumbnail)
 * フィルタプラグイン
 	* [自動ダッキング](https://github.com/hebiiro/al2_auto_ducker)
+	* [記憶](https://github.com/hebiiro/al2_mneme)
 
 ## 🏷️共通事項
 
@@ -30,7 +31,7 @@
 
 ## ⚗️動作確認
 
-* AviUtl ExEdit2 version 2.1.17 https://spring-fragrance.mints.ne.jp/aviutl/
+* AviUtl ExEdit2 version 2.1.21a https://spring-fragrance.mints.ne.jp/aviutl/
 
 ## 💳クレジット
 
